@@ -1,0 +1,33 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# --- Models ---
+*.keras
+*.h5
+*.joblib
+*.pkl
+*.npy
+*.npz
+
+# --- Images and results ---
+results/
+output/
+
+# --- IDE (Visual Studio Code, PyCharm) ---
+.vscode/
+.idea/
+*.swp
+
+#
+.DS_Store
+Thumbs.db
+
+# --- Documentation---
+# 
+*.log
+*.png
